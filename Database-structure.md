@@ -93,3 +93,10 @@ Moves:
 22. Be2 Rxa4 23. f3 Qb4 24. g4 e4 $1 25. f4 Ra2 $1 26. gxf5 Rxb2 27. O-O $1 {}
 27... Rxe2 28. Rc8 Qb6+ 29. Kh1 Rxc8 30. Qxc8+ Kg7 31. fxg6 hxg6 32. f5 Qf6 33. Qxb7 Qe5
 ```
+
+## Flags [TODO]
+
+## Searching for positions [TODO]
+### Stored lines [TODO]
+### Final material [TODO]
+### Home pawns [TODO]

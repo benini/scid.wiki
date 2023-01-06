@@ -4,7 +4,7 @@ Click on the evaluation bar (located to the right of the chessboard), click *+ N
 
 [[/images/engine_add.png|add engine]]
 
-and a new (engine window)[/images/engine_window.png] will open:
+and a new [engine window](/images/engine_window.png) will open:
 
 [[/images/engine_window.png|engine window]]
 

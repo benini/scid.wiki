@@ -17,11 +17,11 @@ This version also includes support for Chess960. Now, you can view and analyze g
 
 ### Dark Theme
 
-The our dark has been refined and it is now the default. It's easier on the eyes and perfect for late-night studying sessions.
+The dark theme has been refined and it is now the default. It's easier on the eyes and perfect for late-night studying sessions.
 
 ### Improved PGN support
 
-It is now possible to directly modify games without having to convert the PGN files.
+It is now possible to directly modify games without having to convert the PGN files. Additionally, new line characters in comments are not removed or added, preserving the formatting chosen by the user.
 
 ##
 We hope you enjoy these new features and that they will help you to improve your chess skills. Happy chess!

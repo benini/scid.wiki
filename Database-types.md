@@ -3,7 +3,7 @@ This section describes the database types available in scid.
 
 ### PGN file
 PGN [(Portable Game Notation)](http://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm) is the most common way to encode games into a single file.
-As implied by its name, its best feature is its portability. Because it is a simple, standardized, text-based format, it can be easily read and written by a wide range of chess software. But even a simple text editor can be used.
+As implied by its name, its best feature is its portability. Because it is a simple, standardized, text-based format, it can be easily read and written by a wide range of chess software. Even a simple text editor can be used.
 
 The drawback is that it is not a very efficient format for storing large numbers of games. A database of thousands or even millions of games can take up a lot of space when stored in PGN format. Furthermore parsing a text file is slow and it is not possible to update a game without also rewriting all the subsequent ones.
 

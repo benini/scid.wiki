@@ -9,7 +9,7 @@ It can store millions of games, use chess engines such as Stockfish and have a s
 The binaries are hosted on sourceforge:
 https://sourceforge.net/projects/scid/
 
-Check out the new [5.0 version](https://github.com/benini/scid/wiki/Version5.0.md)!
+Check out the new [[5.0 version|Version5.0]]!
 
 And maybe offer me a drink if you like it:  
 [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?hosted_button_id=JUD5TVBPJEMZQ)

@@ -3,7 +3,7 @@ This image is an high level representation of a database for storing chess games
 [[/images/db_graph.png|database graph]]
 
 The meaning of most fields should be obvious with an example.
-Let's take this game encode as a PGN ( http://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm ):
+Let's take this game encode as a [PGN]( http://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm ):
 ```
 [Event "Olympic games"]
 [Site "Munchen"]

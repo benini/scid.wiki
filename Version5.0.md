@@ -4,7 +4,7 @@ We are excited to announce the release of our latest version, packed with new fe
 
 ### New Database Format
 
-One of the most significant changes in this version is the introduction of a new database format, [[SCID5|Database-codec:-SCID5]], that allows you to store up to 4 billion games. With this new format you can, for example, import and study the games of your friends from database.lichess.org and use that knowledge to easily beat them :-).
+One of the most significant changes in this version is the introduction of a new database format, [[SCID5|Database-codec-SCID5]], that allows you to store up to 4 billion games. With this new format you can, for example, import and study the games of your friends from database.lichess.org and use that knowledge to easily beat them :-).
 
 
 ### New Engine Window

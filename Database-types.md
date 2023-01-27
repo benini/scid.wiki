@@ -16,6 +16,6 @@ It's all transparent to the user, who only sees the latest version of a game. It
 
 ### SCID5 database [TODO]
 This is the highest performant database available. Both in terms of speed and minimum compressed size.
-[Technical description](https://github.com/benini/scid/wiki/Database-codec:-SCID5).
+[[Technical description|Database-codec-SCID5]].
 
 ### SCID4 database [TODO]

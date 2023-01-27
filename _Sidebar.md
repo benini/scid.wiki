@@ -1,11 +1,11 @@
 * Overview
-    * [Home](https://github.com/benini/scid/wiki/Version5.0.md)
-    * [Version 5.0 new features](https://github.com/benini/scid/wiki/Version5.0.md)
+    * [[Home|Home]]
+    * [[Version 5.0 new features|Version5.0]]
 
 * Database types
-    * [[Intro|Database-types.md]]
-    * [[Database schema|Database-types.md]]
-    * [[SCID5|Database-codec-SCID5.md]]
+    * [[Intro|Database-types]]
+    * [[Database schema|Database-types]]
+    * [[SCID5|Database-codec-SCID5]]
 
 * Chess engines
-    * [[Intro|Chess-engines.md]]
+    * [[Intro|Chess-engines]]

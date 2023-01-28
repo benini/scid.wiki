@@ -1,7 +1,7 @@
 * Overview
     * [[Home|Home]]
-    * [[Version 5.0 new features|Version5.0]]
     * [[Quick-start|Quick-start]]
+    * [[Version 5.0 new features|Version5.0]]
 
 * Chess engines
     * [[Intro|Chess-engines]]

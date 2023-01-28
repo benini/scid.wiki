@@ -40,9 +40,9 @@ There are various way to enter a new move:
 - typing the move on the keyboard
 - moving the mouse over a piece or a square and clicking to accept the suggested move
 
-Variation
-
-Comments
+Adding a new move automatically creates a new variation, as we can see in the toolbar under the chessboard.  Going down the line we discover that it transpose to a known position that seems to lead to a draw. Let's open the _comment window_ (Windows -> Comment Window) and write a comment.  
+Now let's go back to the main line:
+[[/images/quick-start4.png|screenshot4]]
 
 
 ### TODO: Using an Engine
@@ -50,6 +50,7 @@ Comments
 ### Saving a Game
 Saving your annotations and analysis is a great way to keep track of your progress and the first step in creating your own repertoire. You can replace the current game (Game -> Save: replace game) or add it in the current or a different database (Game -> Save: add new game).
 When saving a game, you also have the option to change the information of the game, such as the players' names, the event, the date, the result, etc...
+[[/images/quick-start6.png|screenshot6]]
 
 ### Final Words
 Congratulations on reaching the end of this quick start guide!  

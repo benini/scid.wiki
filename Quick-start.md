@@ -1,4 +1,5 @@
-Chess is a game that has been enjoyed for centuries and, with the recent boom of online gaming, has seen a resurgence in popularity. However, there is still space for a more relaxed, deeper study of the game. SCID is like a personal trainer for your chess game, helping you level up and outplay your opponents. But it's not just about winning, it's also about keeping your brain in tip-top shape, boosting your concentration, and reducing stress.  
+Chess is a game that has been enjoyed for centuries and, with the recent boom of online gaming, has seen a resurgence in popularity. However, there is still space for a more relaxed, deeper study of the game.  
+SCID is like a personal trainer for your chess game, helping you level up and outplay your opponents. But it's not just about winning, it's also about keeping your brain in tip-top shape, boosting your concentration, and reducing stress.  
 So let's get started!
 
 ### Opening a Database
@@ -16,22 +17,24 @@ There are several ways to navigate through the moves of a game:
 
 Let's move forward a couple of move and see which information is available:
 [[/images/quick-start1.png|screenshot1]]
-- Player's names and elo (^1^)
-- Remaining time for the game (^2^)
-- Side to move (^3^)
-- Last move (^4^)
-- Time spent on the last move (may be negative if it is less than the move increment) (^5^)
-- Opening name (^6^)
+- Player's names and elo (1)
+- Remaining time for the game (2)
+- Side to move (3)
+- Last move (4)
+- Time spent on the last move (may be negative if it is less than the move increment) (5)
+- Opening name (6)
 
 ### The Opening
 Chess openings are a crucial part of the game. Studying which moves were played in other games would help in avoiding potential traps and understanding key strategic ideas.  
-Let's click the two bottom buttons of the game list window to search the current position in the database and create the relative statistics:
+Let's click the two bottom buttons of _the game list window_ to search the current position in the database and create the relative statistics:
 [[/images/quick-start2.png|screenshot2]]
 The position occurred in 1259 games. In most cases (923) the same move (cxd5) of the Carlsen-Hou game was played.  
 Bg5 is interesting with the lowest winning rate for black. Let's click it and dig a little more.
 
 ### Editing and Annotating Games
-We added a new move to the game! There are various way to enter a new move:
+We added a new move to the game!
+[[/images/quick-start3.png|screenshot3]]
+There are various way to enter a new move:
 - clicking the move tree
 - dragging the piece you want to move
 - typing the move on the keyboard

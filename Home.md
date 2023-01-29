@@ -5,7 +5,7 @@ a tool all chess players should seize in their quest for victory!
 
 [[/images/screenshot1.png|screenshot]]
 
-I have been maintaining and developing this open-source chess database for several years.  
+I have been maintaining and developing this open-source chess software for several years.  
 Mainly suitable for people who want to study chess and improve their play.  
 It can store millions of games, use chess engines such as Stockfish and have a super fast position search which you can use to study openings or opponents.  
 The binaries are hosted on sourceforge:

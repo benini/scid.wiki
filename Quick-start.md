@@ -44,8 +44,9 @@ Adding a new move automatically creates a new variation, as we can see in the to
 Now let's go back to the main line:
 [[/images/quick-start4.png|screenshot4]]
 
-
-### TODO: Using an Engine
+### Using an Engine
+Chess engines are powerful tools that can help you improve your chess. They can help you analyze your games, find errors and avoid opening traps. But it's important to remember that they should not be abused: always use your own mind first!
+To start an engine click on the evaluation bar and select the desired engine (adding [[new engines|Chess-engines]]) is very easy). The chess engine's evaluation of the current position will be shown, and the best move arrow will indicate the engine's recommended move.
 
 ### Saving a Game
 Saving your annotations and analysis is a great way to keep track of your progress and the first step in creating your own repertoire. You can replace the current game (Game -> Save: replace game) or add it in the current or a different database (Game -> Save: add new game).

@@ -1,6 +1,7 @@
 * Overview
     * [[Home|Home]]
     * [[Quick-start|Quick-start]]
+    * [[Know your opponent|Know-your-opponent]]
     * [[Version 5.0 new features|Version5.0]]
 
 * Chess engines

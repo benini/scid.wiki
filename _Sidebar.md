@@ -1,7 +1,9 @@
 * Overview
     * [[Home|Home]]
-    * [[Quick-start|Quick-start]]
+    * [[Quick start|Quick-start]]
     * [[Know your opponent|Know-your-opponent]]
+    * [[Filter games|Filter-games]]
+    * [[Manage databases|Manage-databases]]
     * [[Version 5.0 new features|Version5.0]]
 
 * Chess engines

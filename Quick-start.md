@@ -16,7 +16,7 @@ There are several ways to navigate through the moves of a game:
 - clicking on a move in the _pgn window_
 
 Let's move forward a couple of move and see which information is available:
-[[/images/quick-start1.png|screenshot1]]
+![screenshot1](images/quick-start1.png)
 - Player's names and elo (1)
 - Remaining time for the game (2)
 - Side to move (3)
@@ -27,13 +27,13 @@ Let's move forward a couple of move and see which information is available:
 ### The Opening
 Chess openings are a crucial part of the game. Studying which moves were played in other games would help in avoiding potential traps and understanding key strategic ideas.  
 Let's click the two bottom buttons of _the game list window_ to search the current position in the database and create the relative statistics:
-[[/images/quick-start2.png|screenshot2]]
+![screenshot2](images/quick-start2.png)
 The position occurred in 1259 games. In most cases (923) the same move (cxd5) of the Carlsen-Hou game was played.  
 Bg5 is interesting with the lowest winning rate for black. Let's click it and dig a little more.
 
 ### Editing and Annotating Games
 We added a new move to the game!
-[[/images/quick-start3.png|screenshot3]]
+![screenshot3](images/quick-start3.png)
 There are various way to enter a new move:
 - clicking the move tree
 - dragging the piece you want to move
@@ -42,7 +42,7 @@ There are various way to enter a new move:
 
 Adding a new move automatically creates a new variation, as we can see in the toolbar under the chessboard.  Going down the line we discover that it transpose to a known position that seems to lead to a draw. Let's open the _comment window_ (Windows -> Comment Window) and write a comment.  
 Now let's go back to the main line:
-[[/images/quick-start4.png|screenshot4]]
+![screenshot4](images/quick-start4.png)
 
 ### Using an Engine
 Chess engines are powerful tools that can help you improve your chess. They can help you analyze your games, find errors and avoid opening traps. But it's important to remember that they should not be abused: always use your own mind first!
@@ -51,7 +51,7 @@ To start an engine click on the evaluation bar and select the desired engine (ad
 ### Saving a Game
 Saving your annotations and analysis is a great way to keep track of your progress and the first step in creating your own repertoire. You can replace the current game (Game -> Save: replace game) or add it in the current or a different database (Game -> Save: add new game).
 When saving a game, you also have the option to change the information of the game, such as the players' names, the event, the date, the result, etc...
-[[/images/quick-start6.png|screenshot6]]
+![screenshot6](images/quick-start6.png)
 
 ### Final Words
 Congratulations on reaching the end of this quick start guide!  

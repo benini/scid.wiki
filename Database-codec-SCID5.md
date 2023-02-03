@@ -2,7 +2,7 @@
 A [[database for chess games|Database-structure]] can be stored in different ways.
 This page describes the SCID5 codec, an high-perfomance codec aiming for maximum speed and minimum size.
 
-[[/images/db_scid5.png|SCID5 database structure]]
+![SCID5 database structure](images/db_scid5.png)
 
 ### Index file (extension .si5)
 This file stores the *Game table* plus *StoredLineID*, *FinalMaterial* and *HomePawn*.  

@@ -1,6 +1,6 @@
 This image is an high level representation of a database for storing chess games:
 
-[[/images/db_graph.png|database graph]]
+![database graph](images/db_graph.png)
 
 The meaning of most fields should be obvious with an example.
 Let's take this game encode as a [PGN]( http://www.saremba.de/chessgml/standards/pgn/pgn-complete.htm ):
@@ -34,7 +34,7 @@ The empty text "" is stored into the table *Round* and assigned the ID 0
 The text "Tal,M" is stored into the table *Player* and assigned the ID 1  
 
 The record inserted in the table *Game* would be:
-```
+```yaml
 GameID: 0
 EventID: 0
 SiteID: 0
@@ -50,13 +50,13 @@ NagCount: 6
 ```
 
 Two record inserted in the table *TagPair*:
-```
+```yaml
 TagPairID: 0
 GameID: 0
 Tag: Source
 Value: Exeter Chess Club
 ```
-```
+```yaml
 TagPairID: 1
 GameID: 0
 Tag: Annotator
@@ -65,25 +65,25 @@ Value: DrDave
 
 three records into the table *Comment*:
 
-```
+```yaml
 CommentID: 0
 GameID: 0
 Comment: Natural moves in the opening
 ```
 
-```
+```yaml
 CommentID: 1
 GameID: 0
 Comment: Tal gives White's formation a sharp push, and after some wobbling, it collapses.
 ```
 
-```
+```yaml
 CommentID: 2
 GameID: 0
 Comment: At last! But Black's nicely centralised and active forces are still in control.
 ```
 and finally one record into the table *PositionSearch*
-```
+```yaml
 GameID: 0
 Moves:
 1. e4 c5 2. Ne2 Nf6 3. d3 Nc6 4. Nd2 {}

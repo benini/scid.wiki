@@ -2,7 +2,7 @@ Understanding your opponent's style and strategy would provide a valuable advant
 One effective way to learn about your opponent is to research their game history, paying particular attention to their preferred openings. Studying these openings and familiarizing yourself with key moves and strategies will give you a significant edge.
 Let's see how scid can help you.
 
-[[/images/know-1.png|screenshot1]]
+[![screenshot1](images/know-1.png)](images/know-1.png)
 Let's imagine we are part of Ding Liren's team for the next World Championship match and our responsibility is to prepare the opening for when he plays with white.  
 We opened a chess database (File -> Open) and created three additional game lists (Windows -> Game List). Then we set four distinct filters (with the [[filter bar|Filter-games#filter-bar]]):
 - all the games;

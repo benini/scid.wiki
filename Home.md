@@ -3,7 +3,7 @@ A chess database software doth appear, scid, by name,
 explore thou canst the history of players and their feats,  
 a tool all chess players should seize in their quest for victory!
 
-[[/images/screenshot1.png|screenshot]]
+![screenshot](images/screenshot1.png)
 
 I have been maintaining and developing this open-source chess software for several years.  
 Mainly suitable for people who want to study chess and improve their play.  

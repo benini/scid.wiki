@@ -2,7 +2,7 @@
 
 We are excited to announce the release of our latest version, packed with new features that will enhance your chess experience.
 
-[[/images/new_version5.png|screenshot]]
+![screenshot](images/new_version5.png)
 
 ### New Database Format
 

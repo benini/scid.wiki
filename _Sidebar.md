@@ -11,5 +11,5 @@
 
 * Database types
     * [[Intro|Database-types]]
-    * [[Database schema|Database-types]]
+    * [[Database schema|Database-structure]]
     * [[SCID5|Database-codec-SCID5]]

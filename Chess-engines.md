@@ -2,11 +2,11 @@ One of the most useful operations is to use a chess engine to analyze a position
 Adding a new chess engine is very easy.
 Click on the evaluation bar (located to the right of the chessboard), click *+ New engine ...*  and then select the engine's executable in the dialog that opened:
 
-[[/images/engine_add.png|add engine]]
+![add engine](images/engine_add.png)
 
 and a new engine window will open:
 
-[[[/images/engine_window.png|engine window]]](images/engine_window.png)
+[![engine window](images/engine_window.png)](images/engine_window.png)
 
 ## Evaluation and best move [TODO]
 ## Engine detailed analysis [TODO]

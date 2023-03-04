@@ -2,12 +2,12 @@ Finding games is one of the main reasons for using a chess database software.
 Let's look at some common usages.
 
 ## Filter bar
-Searching for games of certain players is common. Simply enter the name(s) in the _Game List window_'s filter bar. Only the games where all the words are included in the tags [White] or [Black] will be displayed.
-[![](images/filter_bar_01.png)](images/filter_bar_01.png)
+Searching for games of certain players is common. Simply enter the name(s) in the _Game List window_'s filter bar. Only the games where all the words are included in the tags [White] or [Black] will be displayed.  
+[![](images/filter_bar_01.png)](images/filter_bar_01.png)  
 In the above images we entered _carlsen naka_ and found the games played between Carlsen and Nakamura.
 We can observe that the search is partial and is case insensitive (_Nakamura_ is matched by _naka_).
-Enclosing terms in double quotes perform a full, case sensitive search (_Nakamura, Hikaru_ is NOT matched by _"Nakamura"_ or _"Nakamura, Hikaru"_ but only by the exact _"Nakamura, Hikaru"_)
-[![](images/filter_bar_02.png)](images/filter_bar_02.png)
+Enclosing terms in double quotes perform a full, case sensitive search (_Nakamura, Hikaru_ is NOT matched by _"Nakamura"_ or _"Nakamura, Hikaru"_ but only by the exact _"Nakamura, Hikaru"_)  
+[![](images/filter_bar_02.png)](images/filter_bar_02.png)  
 Special parameters can be used to restrict matching to a specific tag. In the above screen shot _white carlsen_ requires that the [White] tag includes _carlsen_. We can see that both 1.d4 (11 victories, 4 loss) and 1.e4 (7 victories, 1 loss) were very effective against Naka. On the other hand, when Carlsen played as black, Naka had two victories starting with 1.Nf3.
 
 ## Structured search

@@ -10,7 +10,12 @@ Enclosing terms in double quotes perform a full, case sensitive search (_Nakamur
 [![](images/filter_bar_02.png)](images/filter_bar_02.png)  
 Special parameters can be used to restrict matching to a specific tag. In the above screen shot _white carlsen_ requires that the [White] tag includes _carlsen_. We can see that both 1.d4 (11 victories, 4 loss) and 1.e4 (7 victories, 1 loss) were very effective against Naka. On the other hand, when Carlsen played as black, Naka had two victories starting with 1.Nf3.
 
-We can also search for games played on a specific day (_2013.06.13_), on or after a date (>2013.06.13), on or before a date (<2013.06.13).
+For tags like [Date] or [Elo] it is also possible to specify a threshold.
+- _2013.06.13_ search for games played on a specific day
+- _>2013.06.13_ search for games played on or after a specific day
+- _<2013.06.13_ search for games played on or before a specific day
+- _>2100_ search for games were both played have an elo equal or above 2100
+- _<2100_ search for games were both played have an elo equal or below 2100
 
 ## Structured search
 #### Header

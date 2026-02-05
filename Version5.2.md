@@ -11,11 +11,7 @@ The engine window has been overhauled. It now features a real-time evaluation ch
 *   **Auto-Scan:** A new "Autoscan" feature allows the engine to automatically analyze the main line.
 *   **Layout Improvements:** The configuration pane can now be collapsed to save space, and buttons have been reorganized into overflow menus for cleaner access.
 
-<!-- 
-   PLACEHOLDER FOR IMAGE 1 
-   Description: Screenshot of the engine window showing the new evaluation graph/chart.
--->
-![Engine Evaluation Chart](https://placeholder-link-for-engine-chart-image)
+![Engine Evaluation Chart](https://github.com/user-attachments/assets/dc4beadc-92bd-4f56-ba02-4a188c610adf)
 
 ### 2. High-Performance Tree & Statistics
 The Tree window and Statistics calculation have received a major performance boost.
@@ -23,22 +19,14 @@ The Tree window and Statistics calculation have received a major performance boo
 *   **Cleaner UI:** The statistics bars in the Tree window have been redesigned for better readability and clarity.
 *   **Memory Mapped Files:** Underlying file operations now use memory mapping (`FileMap`) for faster database reading and writing.
 
-<!-- 
-   PLACEHOLDER FOR IMAGE 2 
-   Description: Screenshot of the Tree/Statistics window showing the cleaner stats bars.
--->
-![Tree and Statistics Window](https://placeholder-link-for-stats-window-image)
+![Tree and Statistics Window](https://github.com/user-attachments/assets/2404d18c-2e90-4200-b393-ec27407cf8fb)
 
 ### 3. Improved Variation Navigation
 Navigating complex game trees is now more intuitive.
 *   **Keyboard Navigation:** Enhanced support for navigating through variations using keyboard arrow keys, allowing for a smoother review flow.
 *   **Main Line Logic:** Improved handling of main lines and variation promotion.
 
-<!-- 
-   PLACEHOLDER FOR IMAGE 3 
-   Description: Screenshot of a game with variations, highlighting the navigation menu/context.
--->
-![Variation Navigation](https://placeholder-link-for-navigation-image)
+![Variation Navigation](https://github.com/user-attachments/assets/fcaa63f5-e9d6-4af2-b358-adc148aea21a)
 
 ---
 

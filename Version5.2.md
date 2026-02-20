@@ -5,28 +5,27 @@ SCID v5.2 brings significant performance improvements, a modernized user interfa
 ## Key Highlights
 
 ### 1. New Engine Analysis Chart
+![Engine Evaluation Chart](https://github.com/user-attachments/assets/dc4beadc-92bd-4f56-ba02-4a188c610adf)
+
 The engine window has been overhauled. It now features a real-time evaluation chart that visualizes the game's progress.
 *   **Visual Evaluation:** A new graph displays the evaluation score history, with color-coded areas for positive and negative advantages.
 *   **Interactive Cursor:** Hovering over the chart highlights the corresponding move in the game.
 *   **Auto-Scan:** A new "Autoscan" feature allows the engine to automatically analyze the main line.
 *   **Layout Improvements:** The configuration pane can now be collapsed to save space, and buttons have been reorganized into overflow menus for cleaner access.
 
-![Engine Evaluation Chart](https://github.com/user-attachments/assets/dc4beadc-92bd-4f56-ba02-4a188c610adf)
-
 ### 2. High-Performance Tree & Statistics
-The Tree window and Statistics calculation have received a major performance boost.
-*   **Multithreading Support:** Position searches and statistic calculations now utilize multiple CPU cores (`std::thread`), making them significantly faster on modern processors.
-*   **Cleaner UI:** The statistics bars in the Tree window have been redesigned for better readability and clarity.
-*   **Memory Mapped Files:** Underlying file operations now use memory mapping (`FileMap`) for faster database reading and writing.
-
 ![Tree and Statistics Window](https://github.com/user-attachments/assets/2404d18c-2e90-4200-b393-ec27407cf8fb)
 
+The Tree window and Statistics calculation have received a major performance boost.
+*   **Multithreading Support:** Position searches and statistic calculations now utilize multiple CPU cores, making them significantly faster on modern processors.
+*   **Cleaner UI:** The statistics bars in the Tree window have been redesigned for better readability and clarity.
+*   **Memory Mapped Files:** Underlying file operations now use memory mapping for faster database reading and writing.
+
 ### 3. Improved Variation Navigation
+![Variation Navigation](https://github.com/user-attachments/assets/fcaa63f5-e9d6-4af2-b358-adc148aea21a)
+
 Navigating complex game trees is now more intuitive.
 *   **Keyboard Navigation:** Enhanced support for navigating through variations using keyboard arrow keys, allowing for a smoother review flow.
-*   **Main Line Logic:** Improved handling of main lines and variation promotion.
-
-![Variation Navigation](https://github.com/user-attachments/assets/fcaa63f5-e9d6-4af2-b358-adc148aea21a)
 
 ---
 

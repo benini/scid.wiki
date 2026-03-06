@@ -32,6 +32,7 @@ Navigating complex game trees is now more intuitive.
 ## Other Improvements
 
 ### User Interface
+*   **TouchpadScroll:** It is now possible to use the touchpad for both horizontal and vertical scrolling.
 *   **Header Search Redesign:** The Header Search window has been completely rewritten using a grid layout. It is now more compact, aligned, and includes a collapsible "Find games with" flags section.
 *   **Dark Theme Polish:** improved scrollbars and treeview styling for the Dark Theme.
 *   **Clipboard Import:** You can now paste PGN content directly via the board toolbar.
